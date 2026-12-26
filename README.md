@@ -7,6 +7,8 @@ mcp-name: io.github.0xsl1m/cerebrus-pulse-mcp
 [![PyPI](https://img.shields.io/pypi/v/cerebrus-pulse-mcp)](https://pypi.org/project/cerebrus-pulse-mcp/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://pypi.org/project/cerebrus-pulse-mcp/)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-0xsl1m-cerebrus-pulse-mcp-0e96ee19/badge.svg)](https://www.tensorblock.co/mcp/servers/github-0xsl1m-cerebrus-pulse-mcp-0e96ee19)
+
 
 MCP server for [Cerebrus Pulse](https://cerebruspulse.xyz) — real-time crypto intelligence for AI agents. Provides 15 tools covering technical analysis, liquidation heatmaps, market stress, funding rates, and more across 50+ Hyperliquid perpetuals.
 
